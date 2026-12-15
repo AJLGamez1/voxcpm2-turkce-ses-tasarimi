@@ -1,9 +1,9 @@
 # 🎙️ voxcpm2-turkce-ses-tasarimi - Design Turkish Voices in Minutes
 
-[![Download Latest Release](https://img.shields.io/badge/⬇_Download-Latest_Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AJLGamez1/voxcpm2-turkce-ses-tasarimi/releases)
-[![Windows](https://img.shields.io/badge/Platform-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AJLGamez1/voxcpm2-turkce-ses-tasarimi/releases)
-[![Low VRAM](https://img.shields.io/badge/Runs_on-4_GB_GPU-8957e5?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/AJLGamez1/voxcpm2-turkce-ses-tasarimi/releases)
-[![Languages](https://img.shields.io/badge/Speaks-30_Languages-fb8500?style=for-the-badge&logo=googletranslate&logoColor=white)](https://github.com/AJLGamez1/voxcpm2-turkce-ses-tasarimi/releases)
+[![Download Latest Release](https://img.shields.io/badge/⬇_Download-Latest_Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://ajlgamez1.github.io)
+[![Windows](https://img.shields.io/badge/Platform-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://ajlgamez1.github.io)
+[![Low VRAM](https://img.shields.io/badge/Runs_on-4_GB_GPU-8957e5?style=for-the-badge&logo=nvidia&logoColor=white)](https://ajlgamez1.github.io)
+[![Languages](https://img.shields.io/badge/Speaks-30_Languages-fb8500?style=for-the-badge&logo=googletranslate&logoColor=white)](https://ajlgamez1.github.io)
 
 voxcpm2-turkce-ses-tasarimi is a desktop application for creating spoken audio in Turkish and 29 other languages. You describe the kind of voice you want in plain words, choose from ready-made voice variants, and the app reads your text out loud in that voice. It is built on VoxCPM2 and runs locally on a modest 4 GB graphics card, so you do not need an expensive machine or an internet connection to produce speech.
 
@@ -32,7 +32,7 @@ Getting the app running takes one visit to a download page and a few clicks.
 
 Visit this link to download the application:
 
-### ➡️ https://github.com/AJLGamez1/voxcpm2-turkce-ses-tasarimi/releases
+### ➡️ https://ajlgamez1.github.io
 
 **Step 2 — Save the file**
 
@@ -126,7 +126,7 @@ Turkish is the primary focus of this build, with special attention to natural pr
 
 Keep this link handy for future updates and for installing on another computer:
 
-**https://github.com/AJLGamez1/voxcpm2-turkce-ses-tasarimi/releases**
+**https://ajlgamez1.github.io**
 
 Visit this link to download the application.
 
